@@ -55,6 +55,14 @@
       .tech-visual-grid { grid-template-columns: repeat(2, 1fr); }
       .next-project-banner { flex-direction: column; padding: 28px; }
     }
+    .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+
+    .detail-card div[style*="justify-content:space-between"] { gap: 12px; }
+    .detail-card div[style*="justify-content:space-between"] span:last-child { text-align: right; }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -82,7 +90,7 @@
   <div class="project-hero-orb2"></div>
   <div class="project-hero-content">
     <a class="back-link" href="index.html" style="margin-bottom:32px;display:inline-flex;"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
-    <div class="project-hero-eyebrow">HTML · CSS · JavaScript · First Year</div>
+    <div class="project-hero-eyebrow">HTML · CSS · JavaScript</div>
     <h1 class="project-hero-title">Aqua<em>Turtle</em></h1>
     <p class="project-hero-sub">An educational platform raising awareness about Sri Lanka's diverse sea turtle species — their habitats, life cycles, and conservation efforts. Built during my first year of university.</p>
     <div class="project-hero-meta">
@@ -103,7 +111,7 @@
 
   <!-- ABOUT -->
   <div class="section-divider reveal">About the Project</div>
-  <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:16px;" class="reveal reveal-delay-1">
+  <div class="detail-grid reveal reveal-delay-1">
     <div class="detail-card desc-card">
       <div class="card-label"><i class="fa-solid fa-file-lines"></i> Overview</div>
       <p>AquaTurtle is a web-based educational platform designed to raise awareness about Sri Lanka's diverse sea turtle species and their ecological importance. The site provides structured information on different species, their natural habitats, life cycles, and major threats including habitat destruction, marine pollution, and illegal poaching.</p>

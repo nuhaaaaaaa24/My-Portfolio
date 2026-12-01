@@ -71,6 +71,14 @@
       .challenge-problem { border-right: none; border-bottom: 1px solid var(--border); }
       .next-project-banner { flex-direction: column; padding: 28px; }
     }
+    .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+
+    .detail-card div[style*="justify-content:space-between"] { gap: 12px; }
+    .detail-card div[style*="justify-content:space-between"] span:last-child { text-align: right; }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -102,7 +110,7 @@
     <h1 class="project-hero-title">Membership <em>Management System</em></h1>
     <p class="project-hero-sub">A structured backend web application for managing member records — built with Spring Boot, layered architecture, and MySQL, demonstrating RESTful API design and enterprise patterns.</p>
     <div class="project-hero-meta">
-      <span class="meta-chip"><i class="fa-solid fa-user"></i> Personal Project</span>
+      <span class="meta-chip"><i class="fa-solid fa-user"></i> Professional Certificate Project</span>
       <span class="meta-chip"><i class="fa-solid fa-calendar"></i> 2025</span>
       <span class="meta-chip"><i class="fa-brands fa-java"></i> Java</span>
     </div>
@@ -118,7 +126,7 @@
 
   <!-- ABOUT -->
   <div class="section-divider reveal">About the Project</div>
-  <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:16px;" class="reveal reveal-delay-1">
+  <div class="detail-grid reveal reveal-delay-1">
     <div class="detail-card desc-card">
       <div class="card-label"><i class="fa-solid fa-file-lines"></i> Overview</div>
       <p>The Membership Management System is a backend web application built to efficiently manage member records using a clean, scalable Spring Boot architecture. It supports full CRUD operations — add, view, update, and delete member data through a structured REST API.</p>

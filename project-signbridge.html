@@ -499,6 +499,14 @@
       .screenshots-grid { grid-template-columns: 1fr 1fr; }
       .next-project-banner { flex-direction: column; padding: 28px; }
     }
+    .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+
+    .detail-card div[style*="justify-content:space-between"] { gap: 12px; }
+    .detail-card div[style*="justify-content:space-between"] span:last-child { text-align: right; }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -535,7 +543,7 @@
     <a class="back-link" href="index.html" style="margin-bottom: 32px; display:inline-flex;">
       <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
     </a>
-    <div class="project-hero-eyebrow">AI · Computer Vision · Final Year Project</div>
+    <div class="project-hero-eyebrow">AI · Computer Vision</div>
     <h1 class="project-hero-title">Sign<em>Bridge</em></h1>
     <p class="project-hero-sub">
       Real-time sign language translation bridging communication between the hearing and deaf communities through gesture-based AI.

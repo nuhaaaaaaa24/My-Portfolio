@@ -1344,3 +1344,6 @@ footer {
 ::-webkit-scrollbar-track { background: var(--bg-base); }
 ::-webkit-scrollbar-thumb { background: rgba(0, 255, 136, 0.2); border-radius: 2px; }
 ::-webkit-scrollbar-thumb:hover { background: rgba(0, 255, 136, 0.4); }
+
+.detail-card div[style*="justify-content:space-between"] { gap: 12px; }
+.detail-card div[style*="justify-content:space-between"] span:last-child { text-align: right; }

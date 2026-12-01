@@ -71,6 +71,14 @@
       .challenge-problem { border-right: none; border-bottom: 1px solid var(--border); }
       .next-project-banner { flex-direction: column; padding: 28px; }
     }
+    .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+
+    .detail-card div[style*="justify-content:space-between"] { gap: 12px; }
+    .detail-card div[style*="justify-content:space-between"] span:last-child { text-align: right; }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -118,7 +126,7 @@
 
   <!-- ABOUT -->
   <div class="section-divider reveal">About the Project</div>
-  <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:16px;" class="reveal reveal-delay-1">
+  <div class="detail-grid reveal reveal-delay-1">
     <div class="detail-card desc-card">
       <div class="card-label"><i class="fa-solid fa-file-lines"></i> Overview</div>
       <p>Budgetly is a smart budgeting app developed as a personal project to deepen full-stack JavaScript skills. The app helps users track income and expenses, categorize spending, and make informed financial decisions.</p>

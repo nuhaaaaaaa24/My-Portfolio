@@ -71,6 +71,14 @@
       .challenge-problem { border-right: none; border-bottom: 1px solid var(--border); }
       .next-project-banner { flex-direction: column; padding: 28px; }
     }
+    .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+
+    .detail-card div[style*="justify-content:space-between"] { gap: 12px; }
+    .detail-card div[style*="justify-content:space-between"] span:last-child { text-align: right; }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -102,7 +110,7 @@
     <h1 class="project-hero-title">Book<em>Bliss</em></h1>
     <p class="project-hero-sub">A community platform for readers to connect, track their reading journey, and engage in shared literary experiences — built with PHP and Laravel.</p>
     <div class="project-hero-meta">
-      <span class="meta-chip"><i class="fa-solid fa-users"></i> Group Project</span>
+      <span class="meta-chip"><i class="fa-solid fa-users"></i> Individual Project</span>
       <span class="meta-chip"><i class="fa-solid fa-calendar"></i> 2024</span>
       <span class="meta-chip"><i class="fa-solid fa-book"></i> Community Platform</span>
     </div>
@@ -118,7 +126,7 @@
 
   <!-- ABOUT -->
   <div class="section-divider reveal">About the Project</div>
-  <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:16px;" class="reveal reveal-delay-1">
+  <div class="about-grid reveal reveal-delay-1">
     <div class="detail-card desc-card">
       <div class="card-label"><i class="fa-solid fa-file-lines"></i> Overview</div>
       <p>BookBliss is a community-driven platform built for readers to connect, share reviews, and track their literary journeys. Users can join reading challenges, participate in book discussions, and engage in a shared ecosystem centered around literature.</p>
